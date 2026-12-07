@@ -1,0 +1,75 @@
+==========================================================================
+                   STREAM PROCESSING RESULTS REPORT
+              Real-Time & Batch Logistics Performance Analysis
+==========================================================================
+
+Report Generated: 2026-01-22 00:17:16
+Processing Engine: Apache Flink 1.14.0
+Message Broker: Apache Kafka
+Start Time: 2026-01-22 00:15:29
+Report Time: 2026-01-22 00:17:16
+Status: RUNNING
+
+==========================================================================
+                    TASK 3: HIGH-TRAFFIC ALERTING
+==========================================================================
+
+Alert Trigger Condition: Traffic_Status='Heavy' AND Shipment_Status='In Transit'
+State Management: ValueState for consecutive alert tracking
+
+ALERT STATISTICS:
+--------------------------------------------------
+Total Alerts Generated:    100
+CRITICAL Alerts:           35
+HIGH Alerts:               24
+MEDIUM Alerts:             41
+
+ALERTS BY ASSET:
+--------------------------------------------------
+Asset_ID        Alert_Count    
+------------------------------
+Truck_3         11             
+Truck_2         12             
+Truck_1         8              
+Truck_7         11             
+Truck_6         9              
+Truck_5         5              
+Truck_4         12             
+Truck_9         10             
+Truck_10        12             
+Truck_8         10             
+
+RECENT ALERTS (Last 20):
+--------------------------------------------------------------------------------
+[2026-01-22T00:16:20.015Z] HIGH | Asset: Truck_4 | Traffic: Heavy | Shipment: In Transit | Waiting: 36.0 min | Consecutive: 1 | Severity: HIGH | Location: (-84.6425, 70.4570)
+[2026-01-22T00:16:20.115Z] MEDIUM | Asset: Truck_4 | Traffic: Heavy | Shipment: In Transit | Waiting: 26.0 min | Consecutive: 2 | Severity: MEDIUM | Location: (72.8374, 179.4522)
+[2026-01-22T00:16:20.729Z] MEDIUM | Asset: Truck_2 | Traffic: Heavy | Shipment: In Transit | Waiting: 10.0 min | Consecutive: 1 | Severity: MEDIUM | Location: (33.0027, -70.5854)
+[2026-01-22T00:16:20.731Z] HIGH | Asset: Truck_8 | Traffic: Heavy | Shipment: In Transit | Waiting: 42.0 min | Consecutive: 1 | Severity: HIGH | Location: (-12.4520, -174.3397)
+[2026-01-22T00:16:20.733Z] MEDIUM | Asset: Truck_5 | Traffic: Heavy | Shipment: In Transit | Waiting: 30.0 min | Consecutive: 1 | Severity: MEDIUM | Location: (13.7939, 25.2973)
+[2026-01-22T00:16:21.018Z] CRITICAL | Asset: Truck_7 | Traffic: Heavy | Shipment: In Transit | Waiting: 54.0 min | Consecutive: 1 | Severity: CRITICAL | Location: (68.1545, 43.8007)
+[2026-01-22T00:16:21.130Z] MEDIUM | Asset: Truck_2 | Traffic: Heavy | Shipment: In Transit | Waiting: 22.0 min | Consecutive: 1 | Severity: MEDIUM | Location: (-60.0975, -13.7518)
+[2026-01-22T00:16:21.230Z] HIGH | Asset: Truck_2 | Traffic: Heavy | Shipment: In Transit | Waiting: 33.0 min | Consecutive: 2 | Severity: HIGH | Location: (18.1994, 40.5771)
+[2026-01-22T00:16:21.318Z] HIGH | Asset: Truck_7 | Traffic: Heavy | Shipment: In Transit | Waiting: 43.0 min | Consecutive: 1 | Severity: HIGH | Location: (-80.9601, 52.6140)
+[2026-01-22T00:16:21.719Z] CRITICAL | Asset: Truck_3 | Traffic: Heavy | Shipment: In Transit | Waiting: 58.0 min | Consecutive: 1 | Severity: CRITICAL | Location: (62.9549, 134.6387)
+[2026-01-22T00:16:21.732Z] CRITICAL | Asset: Truck_2 | Traffic: Heavy | Shipment: In Transit | Waiting: 55.0 min | Consecutive: 1 | Severity: CRITICAL | Location: (57.5550, 179.2349)
+[2026-01-22T00:16:21.832Z] MEDIUM | Asset: Truck_10 | Traffic: Heavy | Shipment: In Transit | Waiting: 14.0 min | Consecutive: 1 | Severity: MEDIUM | Location: (-51.6025, 114.3963)
+[2026-01-22T00:16:21.933Z] CRITICAL | Asset: Truck_10 | Traffic: Heavy | Shipment: In Transit | Waiting: 47.0 min | Consecutive: 2 | Severity: CRITICAL | Location: (-31.9959, 164.6097)
+[2026-01-22T00:16:22.033Z] HIGH | Asset: Truck_10 | Traffic: Heavy | Shipment: In Transit | Waiting: 13.0 min | Consecutive: 3 | Severity: HIGH | Location: (56.2829, 49.0292)
+[2026-01-22T00:16:22.120Z] CRITICAL | Asset: Truck_4 | Traffic: Heavy | Shipment: In Transit | Waiting: 55.0 min | Consecutive: 1 | Severity: CRITICAL | Location: (76.8582, -8.4829)
+[2026-01-22T00:16:22.133Z] MEDIUM | Asset: Truck_9 | Traffic: Heavy | Shipment: In Transit | Waiting: 30.0 min | Consecutive: 1 | Severity: MEDIUM | Location: (-89.0981, 33.8294)
+[2026-01-22T00:16:22.133Z] CRITICAL | Asset: Truck_6 | Traffic: Heavy | Shipment: In Transit | Waiting: 50.0 min | Consecutive: 1 | Severity: CRITICAL | Location: (14.1533, 164.1186)
+[2026-01-22T00:16:22.233Z] MEDIUM | Asset: Truck_6 | Traffic: Heavy | Shipment: In Transit | Waiting: 20.0 min | Consecutive: 2 | Severity: MEDIUM | Location: (41.7679, -95.8135)
+[2026-01-22T00:17:16.540Z] MEDIUM | Asset: Truck_6 | Traffic: Heavy | Shipment: In Transit | Waiting: 16.0 min | Consecutive: 1 | Severity: MEDIUM | Location: (22.2748, -131.7086)
+[2026-01-22T00:17:16.715Z] CRITICAL | Asset: Truck_3 | Traffic: Heavy | Shipment: In Transit | Waiting: 54.0 min | Consecutive: 1 | Severity: CRITICAL | Location: (2.6709, -80.8879)
+
+==========================================================================
+                    SUMMARY
+==========================================================================
+
+  ✓ Task 2: Real-Time Waiting Time - 5-minute tumbling window active
+  ✓ Task 3: High-Traffic Alerting - 100 alerts generated
+  ✓ Task 4: Stream Result Export - Reports saved to /tmp/stream_results
+
+==========================================================================
+                              END OF REPORT
+==========================================================================

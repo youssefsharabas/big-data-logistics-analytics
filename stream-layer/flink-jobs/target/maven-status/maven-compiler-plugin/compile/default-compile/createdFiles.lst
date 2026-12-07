@@ -1,0 +1,9 @@
+com/logistics/stream/LogisticsEvent.class
+com/logistics/stream/LogisticsStreamProcessor.class
+com/logistics/stream/HighTrafficAlertFunction.class
+com/logistics/stream/TrafficAlert.class
+com/logistics/stream/WaitingTimeAccumulator.class
+com/logistics/stream/WaitingTimeResult.class
+com/logistics/stream/LogisticsEventDeserializer.class
+com/logistics/stream/WaitingTimeWindowFunction.class
+com/logistics/stream/WaitingTimeAggregator.class
